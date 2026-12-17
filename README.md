@@ -17,3 +17,16 @@ This was developed using virtual enviornment (venv) in linux OS.
 CREATE AN ISSUE IF IT IS NOT EXECUTING IN YOUR SYSTEM, I'LL SOLVE IT.
 
 For any queries, issues, further explanation or anything else, Please create an issue.
+
+---
+
+<div align="center">
+
+**⎬coded by⎨ ⌘‣ [Mr. Mudgal](https://github.com/mr-mudgal) | [LinkedIn](https://linkedin.com/in/mr-mudgal)**
+<br>
+*Code with intent. Ship with reliability.*
+<br>
+<br>
+[⬆ Back to Top](#-quantquery)
+
+</div>
